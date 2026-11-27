@@ -1,0 +1,5 @@
+Hazme un short vertical de GTA 6 sobre los récords que rompió su primer tráiler.
+Antes de escribir nada, investiga en la web y verifica cada cifra con su fuente.
+Luego escribe el guion, genera la voz, anima las escenas con las imágenes oficiales de material/ y ponle música de fondo.
+Sigue las reglas del CLAUDE.md y usa las herramientas que ya tienes en herramientas/.
+Cuando termines, revisa tú mismo los fotogramas y dime dónde está el MP4.

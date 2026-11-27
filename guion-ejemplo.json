@@ -1,0 +1,28 @@
+{
+  "titulo": "Título interno del short (no sale en pantalla)",
+
+  "texto_voz": "Gancho en la primera frase. Después los datos, con los números en letras: noventa millones, ocho coma nueve millones, dos mil veintitrés. Los nombres en inglés se escriben como suenan: Míster Bist. Unos 480 a 560 caracteres en total. ¿Y la pregunta final? Dímelo en los comentarios.",
+
+  "subtitulos": {
+    "noventa millones": "90 millones",
+    "ocho coma nueve millones": "8,9 millones",
+    "dos mil veintitrés": "2023",
+    "Míster Bist": "MrBeast",
+    "GTA seis": "GTA 6"
+  },
+
+  "fuentes": [
+    {"dato": "Cada dato que sale en el guion", "url": "https://enlace-de-la-fuente-verificada"}
+  ],
+
+  "escenas": [
+    {"tipo": "titulo", "lineas": ["GANCHO", "EN DOS LÍNEAS"], "imagen": "jason-y-lucia.jpg"},
+    {"desde": "Después los datos", "tipo": "cifra", "valor": 90, "sufijo": " M", "arriba": "TEXTO CORTO ARRIBA", "etiqueta": "qué significa la cifra", "fuente": "Nombre de la fuente"},
+    {"desde": "ocho coma nueve", "tipo": "cifra", "valor": 8.9, "sufijo": " M", "etiqueta": "los decimales salen solos con coma", "imagen": "pareja-en-coche.jpg", "fuente": "Nombre de la fuente"},
+    {"desde": "Los nombres", "tipo": "comparar", "titulo": "A CONTRA B", "items": [{"nombre": "Lo nuestro", "valor": 90, "texto": "90 M"}, {"nombre": "El rival", "valor": 59, "texto": "59 M"}], "revelar": ["Los nombres", "Míster Bist"], "fuente": "Nombre de la fuente"},
+    {"desde": "otra frase exacta", "tipo": "lista", "titulo": "TRES COSAS", "items": [["Primera", "detalle corto"], ["Segunda", "detalle corto"], ["Tercera", "detalle corto"]], "revelar": ["frase de la primera", "frase de la segunda", "frase de la tercera"]},
+    {"desde": "otra frase exacta", "tipo": "fecha", "dia": "5", "mes": "DIC", "anio": "2023", "etiqueta": "Qué pasó ese día"},
+    {"desde": "Unos 480", "tipo": "frase", "lineas": ["UNA FRASE", "QUE PEGUE"], "imagen": "letrero-vice-city.jpg"},
+    {"desde": "¿Y la pregunta", "tipo": "pregunta", "lineas": ["¿LA PREGUNTA ENTERA?", "Dímelo en los comentarios"], "imagen": "golpe-con-fuego.jpg"}
+  ]
+}

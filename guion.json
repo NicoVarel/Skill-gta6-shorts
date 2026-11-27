@@ -1,0 +1,32 @@
+{
+  "titulo": "Los tres récords del primer tráiler de GTA 6",
+
+  "texto_voz": "Noventa millones de vistas en un solo día. Eso hizo el primer tráiler de GTA seis en YouTube, y Guínes le dio tres récords mundiales. Uno: el anuncio de un videojuego más visto en veinticuatro horas. Dos: el tráiler de videojuego con más me gusta, casi nueve millones. Tres: el video no musical más visto en un día, por encima de Míster Bist y sus cincuenta y nueve millones. Y el juego sale este diecinueve de noviembre. ¿Cuántas veces viste el tráiler? Dímelo en los comentarios.",
+
+  "subtitulos": {
+    "Noventa millones": "90 millones",
+    "GTA seis": "GTA 6",
+    "Guínes": "Guinness",
+    "veinticuatro horas": "24 horas",
+    "nueve millones": "9 millones",
+    "Míster Bist": "MrBeast",
+    "cincuenta y nueve millones": "59 millones",
+    "diecinueve de noviembre": "19 de noviembre"
+  },
+
+  "fuentes": [
+    {"dato": "90.421.491 vistas en 24 horas: anuncio de videojuego más visto en YouTube", "url": "https://www.guinnessworldrecords.com/world-records/407081-most-viewed-videogame-reveal-on-youtube-in-24-hours"},
+    {"dato": "Tres récords: más visto, 8,9 millones de me gusta y video no musical más visto en 24 horas", "url": "https://www.guinnessworldrecords.com/news/2023/12/grand-theft-auto-vi-first-look-becomes-most-viewed-videogame-trailer-in-24-hours-762030"},
+    {"dato": "Superó el video de MrBeast de agosto de 2023, que hizo 59,4 millones en 24 horas", "url": "https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/"},
+    {"dato": "Lanzamiento el 19 de noviembre de 2026", "url": "https://www.rockstargames.com/VI"}
+  ],
+
+  "escenas": [
+    {"tipo": "titulo", "lineas": ["90 MILLONES", "EN UN SOLO DÍA"], "imagen": "jason-y-lucia.jpg"},
+    {"desde": "Eso hizo el primer tráiler", "tipo": "cifra", "valor": 90, "sufijo": " M", "arriba": "VISTAS EN 24 HORAS", "etiqueta": "primer tráiler de GTA 6 en YouTube", "imagen": "vice-city-desde-arriba.jpg", "fuente": "Guinness World Records"},
+    {"desde": "Uno: el anuncio", "tipo": "lista", "titulo": "3 RÉCORDS GUINNESS", "items": [["Anuncio de videojuego más visto", "90,4 millones en 24 horas"], ["Tráiler de juego con más me gusta", "8,9 millones"], ["Video no musical más visto", "en un solo día"]], "revelar": ["Uno: el anuncio", "Dos: el tráiler", "Tres: el video"], "imagen": "letrero-vice-city.jpg", "fuente": "Guinness World Records"},
+    {"desde": "por encima de Míster Bist", "tipo": "comparar", "titulo": "GTA 6 CONTRA MRBEAST", "items": [{"nombre": "Tráiler de GTA 6", "valor": 90.4, "texto": "90,4 M"}, {"nombre": "MrBeast, agosto de 2023", "valor": 59.4, "texto": "59,4 M"}], "revelar": ["por encima de Míster Bist", "y sus cincuenta y nueve"], "fuente": "TechCrunch"},
+    {"desde": "Y el juego sale", "tipo": "fecha", "dia": "19", "mes": "NOV", "anio": "2026", "etiqueta": "Llega GTA 6", "imagen": "pareja-en-coche.jpg", "fuente": "Rockstar Games"},
+    {"desde": "¿Cuántas veces viste", "tipo": "pregunta", "lineas": ["¿CUÁNTAS VECES VISTE EL TRÁILER?", "Dímelo en los comentarios"], "imagen": "golpe-con-fuego.jpg"}
+  ]
+}

@@ -1,0 +1,15 @@
+PROMPT 0 · EL MANUAL
+Antes de empezar, enséñame tu CLAUDE.md y resúmeme en 5 puntos las reglas que vas a seguir.
+
+PROMPT 1 · INVESTIGAR
+Vamos a hacer tres shorts verticales de GTA 6, uno por tema:
+1. Los récords que rompió su primer tráiler.
+2. La ciudad real que hay detrás de Vice City.
+3. Quiénes son Jason y Lucía, los protagonistas.
+Primero investiga en la web y verifica cada dato con su fuente. Enséñame la lista de datos con sus enlaces. Todavía no escribas guiones.
+
+PROMPT 2 · GUIONES
+Perfecto. Ahora escribe los tres guiones siguiendo las reglas del CLAUDE.md y enséñamelos.
+
+PROMPT 3 · FABRICAR
+Me gustan. Fabrica los tres: voz, animación con las imágenes oficiales de material/ y música de fondo. Revisa tú mismo unos fotogramas de cada uno y déjalos en resultados/.

@@ -1,0 +1,4 @@
+playwright>=1.48
+numpy>=1.26
+static-ffmpeg>=2.7
+certifi>=2024.2.2

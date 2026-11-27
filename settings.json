@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Bash(.venv/bin/python:*)",
+      "Bash(.venv/Scripts/python.exe:*)",
+      "Bash(.venv/bin/python herramientas/hacer_short.py:*)",
+      "Bash(.venv/bin/python herramientas/fotogramas.py:*)",
+      "Bash(.venv/Scripts/python.exe herramientas/hacer_short.py:*)",
+      "Bash(.venv/Scripts/python.exe herramientas/fotogramas.py:*)",
+      "Bash(mkdir:*)",
+      "Bash(ls:*)",
+      "Read(./**)",
+      "Write(./proyecto/**)",
+      "Edit(./proyecto/**)",
+      "Bash(cp:*)",
+      "Bash(open:*)",
+      "Write(./resultados/**)",
+      "Glob",
+      "Grep"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(**/.env)",
+      "Skill",
+      "Agent"
+    ]
+  }
+}
